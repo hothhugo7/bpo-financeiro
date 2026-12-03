@@ -11,13 +11,14 @@ export function WhatsAppButton({
 }: {
   href: string
   children: ReactNode
-  variant?: "silver" | "default"
+  variant?: "silver" | "default" | "outline" | "positive"
   className?: string
 }) {
   return (
     <a className={cn("site-action", "site-action-" + variant, className)} href={href} target="_blank" rel="noopener noreferrer">
       <MessageCircle size={17} strokeWidth={1.7} aria-hidden="true" />
       {children}
+      <span className="sr-only"> (abre o WhatsApp)</span>
     </a>
   )
 }
